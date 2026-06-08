@@ -1,0 +1,10 @@
+
+.sidebar{
+    display: flex;
+    width: 54px;
+    transition: width 300ms ease;
+}
+
+.sidebar.open{
+    width: 256px;
+}
